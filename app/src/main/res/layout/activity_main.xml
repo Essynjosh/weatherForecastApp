@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/cityInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter city name"/>
+
+    <Button
+        android:id="@+id/searchButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Get Weather"/>
+
+    <TextView
+        android:id="@+id/cityName"
+        android:textSize="24sp"
+        android:layout_marginTop="20dp"
+        android:text="City"/>
+
+    <TextView
+        android:id="@+id/temperature"
+        android:textSize="24sp"
+        android:layout_marginTop="10dp"
+        android:text="Temperature"/>
+
+    <TextView
+        android:id="@+id/weatherCondition"
+        android:textSize="24sp"
+        android:layout_marginTop="10dp"
+        android:text="Condition"/>
+
+</LinearLayout>
